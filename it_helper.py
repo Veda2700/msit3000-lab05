@@ -7,6 +7,8 @@ Description:
     It evaluates length, use of numbers, and special characters to determine if the password is Weak, Medium, or Strong. 
 """
 
+# Version 1.1 - Added task and session logging feature 
+
 # Data structure 1 - list of accepted special characters
 special_chars = ["!", "@", "#", "$", "%", "&", "*", "^", "-", "_"]
 
