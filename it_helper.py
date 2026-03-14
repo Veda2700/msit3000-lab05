@@ -1,12 +1,10 @@
 """
 Password Strength Checker
 Author: Vedeash Mahendiran
-Course: MSIT 3000 - Lab 05
+Course: MSIT 3000 : Lab 05
 Description:
     This script checks the strength of a password entered by the user.
-    It evaluates length, use of numbers, and special characters to
-    determine if the password is Weak, Medium, or Strong. It also
-    gives the user tips on how to improve their password.
+    It evaluates length, use of numbers, and special characters to determine if the password is Weak, Medium, or Strong. 
 """
 
 # Data structure 1 - list of accepted special characters
@@ -75,7 +73,7 @@ def main():
             continue
 
         if user_password.lower() == "quit":
-            print("Goodbye!")
+            print("Bye..see you again!")
             break
 
         # Run the three-step check
